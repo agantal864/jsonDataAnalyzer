@@ -207,6 +207,8 @@ The `infer-relationship` command detects implicit foreign-key-like links between
 
 ## Project Layout
 
+- Make sure the json input is in the same directory as data_analyzer.py
+
 ```text
 jsonDataAnalyzer/
 ├── data_analyzer.py
