@@ -174,4 +174,7 @@ jsonDataAnalyzer/
 └── pyproject.toml
 ```
 
+## Future Features
 
+- Counts: display frequency counts for scalar values
+- Type inference: automatically detect and report data types
